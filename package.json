@@ -1,0 +1,10 @@
+{
+  "name": "logweaver",
+  "version": "1.0.0",
+  "description": "Aggregates and formats logs into timelines",
+  "main": "src/logweaver.js",
+  "scripts": {
+    "start": "node src/logweaver.js ./logs"
+  },
+  "license": "MIT"
+}
